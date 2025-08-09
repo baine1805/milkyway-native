@@ -1,0 +1,23 @@
+﻿Cmake / MSVC build artifacts
+/build/
+/CMakeFiles/
+/CMakeCache.txt
+/*.sln
+/*.vcxproj*
+/.vs/
+/x64/
+/Debug/
+/Release/
+/bin/
+/obj/
+/ipch/
+/*.user
+*.pdb
+*.ilk
+*.log
+*.tlog
+*.lastbuildstate
+*.opendb
+*.cache
+*.db
+*.cso
